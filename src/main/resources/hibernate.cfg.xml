@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration SYSTEM 
+"http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+   
+        <property name = "dialect">
+            org.hibernate.dialect.MySQL8Dialect
+        </property>
+      
+        <property name = "connection.driver_class">
+            com.mysql.jdbc.Driver
+        </property>
+      
+        <!-- Assume test is the database name -->
+      
+        <property name = "connection.url">
+            jdbc:mysql://localhost:3306/vmsblogdatabase
+        </property>
+      
+        <property name = "connection.username">
+            root
+        </property>
+      
+        <property name = "connection.password">
+           
+        </property>
+        <property name = "hbm2ddl.auto">
+            update
+        </property>
+        <property name = "show_sql">
+            true
+        </property>
+      
+        <mapping class="com.blog.entities.addcategory"/> 
+        <mapping class="com.blog.entities.addsubcategory"/> 
+        <mapping class="com.blog.entities.blog"/> 
+        <mapping class="com.blog.entities.addcontent"/> 
+        <mapping class="com.blog.entities.register"/> 
+        <mapping class="com.blog.entities.newslatter"/> 
+        <mapping class="com.blog.entities.addbook"/>            
+        <mapping class="com.blog.entities.addebookcat"/>            
+        <mapping class="com.blog.entities.bookrateandreview"/>            
+        <mapping class="com.blog.entities.reviewreply"/>            
+        <mapping class="com.blog.entities.cart"/>            
+        <mapping class="com.blog.entities.payment"/>            
+        <mapping class="com.blog.entities.orders"/>            
+      
+    </session-factory>
+</hibernate-configuration>
+
